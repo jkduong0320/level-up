@@ -37,6 +37,6 @@ window.LEVELUP_CONFIG = {
 
   about: {
     designer:  'Jaden Duong',
-    caseStudy: 'https://jadenduong.webflow.io'
+    caseStudy: 'https://jadenduong.design/levelup'
   }
 };
