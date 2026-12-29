@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Level UP! · Level up friendships through real-life missions</title>
+<meta name="description" content="Level UP! is a social app where friends complete real-life missions together and level up their friendship. Try the interactive demo.">
+<meta name="theme-color" content="#ffffff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Level UP!">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Level UP!">
+<meta property="og:description" content="Level up friendships through real-life missions. Try the interactive demo.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script defer src="config.js"></script>
+<script defer src="vendor/qrcode.js"></script>
+<script defer src="js/data.js"></script>
+<script defer src="js/store.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/screens.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body>
+<div class="stage">
+  <aside class="side" aria-label="About this demo">
+    <div class="side-brand"><span class="side-mark" id="sideMark"></span><span class="side-name">Level UP!</span></div>
+    <p class="side-tag">A social app where friends level up their friendship by doing real-life missions together.</p>
+    <h2>Try the core loop</h2>
+    <ol class="steps">
+      <li>Open <b>Missions</b> and tap <b>Wilderness Explorer</b>.</li>
+      <li>Invite three friends. Include <b>sara_r</b> and <b>alex_a</b> to see a level up.</li>
+      <li>Add a photo, or use a sample.</li>
+      <li>Post it, then watch your friends react.</li>
+    </ol>
+    <div class="qr-block"><div class="qr" id="qr"></div><p><b>Open on your phone</b>Scan, then add it to your home screen.</p></div>
+    <div class="side-links"><button type="button" id="sideReset">Reset demo</button><a id="sideCase" href="#" target="_blank" rel="noopener">Case study</a></div>
+    <p class="side-credit" id="sideCredit"></p>
+  </aside>
+  <div class="device">
+    <div class="phone" id="phone">
+      <main class="screen" id="screen" tabindex="-1"></main>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+      <button class="actionbar" id="actionbar" type="button" hidden></button>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      <div class="layer" id="layer" hidden></div>
+      <input type="file" id="filePick" class="sr" accept="image/*" tabindex="-1" aria-hidden="true">
+    </div>
+  </div>
+</div>
+<noscript><p style="padding:24px;text-align:center">Level UP! needs JavaScript to run.</p></noscript>
+</body>
+</html>
