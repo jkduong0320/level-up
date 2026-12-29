@@ -1,5 +1,5 @@
 /* Level UP! service worker: installable, and works offline after the first visit */
-const CACHE = 'levelup-v1';
+const CACHE = 'levelup-v2';
 const SHELL = [
   './', './index.html', './styles.css', './config.js', './manifest.webmanifest',
   './js/data.js', './js/store.js', './js/ui.js', './js/screens.js', './js/app.js',
